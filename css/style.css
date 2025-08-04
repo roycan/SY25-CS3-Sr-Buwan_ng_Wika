@@ -1,0 +1,372 @@
+/* Custom CSS for Buwan ng Wika Website */
+
+/* Global Styles */
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navigation Styles */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand .navbar-item {
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.navbar-item:hover {
+    background-color: rgba(255,255,255,0.1) !important;
+    color: white !important;
+}
+
+/* Hero Section */
+.hero.is-primary {
+    background: linear-gradient(135deg, #0052cc 0%, #ff3860 50%, #ffdd57 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero.is-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="white" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="white" opacity="0.1"/><circle cx="50" cy="10" r="1" fill="white" opacity="0.1"/><circle cx="10" cy="60" r="1" fill="white" opacity="0.1"/><circle cx="90" cy="40" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+    pointer-events: none;
+}
+
+.hero-body {
+    position: relative;
+    z-index: 1;
+}
+
+.hero .title {
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero .subtitle {
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+    animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+.hero p {
+    animation: fadeInUp 1s ease-out 0.4s both;
+}
+
+.hero .button {
+    animation: fadeInUp 1s ease-out 0.6s both;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.hero .button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+.animate-bounce {
+    animation: bounce 2s infinite;
+    color: white;
+    opacity: 0.8;
+}
+
+/* Stats Section */
+.stats-box {
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.stats-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}
+
+/* Gallery Section */
+.photo-card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.photo-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.photo-card img {
+    transition: all 0.3s ease;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.photo-card:hover img {
+    transform: scale(1.05);
+}
+
+.photo-card .card-content {
+    padding: 1rem;
+}
+
+.photo-card .media-content .title {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.photo-card .media-content .subtitle {
+    font-size: 0.9rem;
+    color: #7a7a7a;
+}
+
+.category-tag {
+    font-size: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+/* Filter Buttons */
+.filter-btn {
+    margin: 0.2rem;
+    transition: all 0.3s ease;
+}
+
+.filter-btn.is-primary {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+/* Cultural Image */
+.cultural-image {
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.cultural-image:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Form Styles */
+.box {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.input:focus, .textarea:focus, .select select:focus {
+    border-color: #0052cc;
+    box-shadow: 0 0 0 0.125em rgba(0, 82, 204, 0.25);
+}
+
+.file-label:hover .file-cta {
+    background-color: #f5f5f5;
+}
+
+/* Modal Styles */
+.modal-content {
+    position: relative;
+    max-width: 90vw;
+    max-height: 90vh;
+}
+
+.modal-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    padding: 2rem 1rem 1rem;
+    border-radius: 0 0 6px 6px;
+}
+
+#modal-image {
+    border-radius: 6px;
+    max-height: 90vh;
+    width: auto;
+}
+
+/* Footer */
+.footer {
+    border-top: 4px solid #0052cc;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .hero .title {
+        font-size: 2.5rem;
+    }
+    
+    .hero .subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .stats-box {
+        margin-bottom: 1rem;
+    }
+    
+    .photo-card img {
+        height: 200px;
+    }
+    
+    .hero .button {
+        margin: 0.5rem;
+    }
+    
+    .modal-content {
+        margin: 1rem;
+    }
+    
+    .columns.is-multiline .column {
+        padding: 0.5rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero .title {
+        font-size: 2rem;
+    }
+    
+    .hero .subtitle {
+        font-size: 1.2rem;
+    }
+    
+    .photo-card img {
+        height: 180px;
+    }
+    
+    .buttons.is-centered .button {
+        margin: 0.2rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Custom Colors for Filipino Theme */
+.has-text-filipino-blue {
+    color: #0052cc !important;
+}
+
+.has-text-filipino-red {
+    color: #ff3860 !important;
+}
+
+.has-text-filipino-yellow {
+    color: #ffdd57 !important;
+}
+
+.has-background-filipino-blue {
+    background-color: #0052cc !important;
+}
+
+.has-background-filipino-red {
+    background-color: #ff3860 !important;
+}
+
+.has-background-filipino-yellow {
+    background-color: #ffdd57 !important;
+}
+
+/* Success/Error Messages */
+.notification.is-success {
+    background-color: #23d160;
+    color: white;
+}
+
+.notification.is-danger {
+    background-color: #ff3860;
+    color: white;
+}
+
+/* Scroll to top button */
+.scroll-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    background: #0052cc;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.scroll-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+.scroll-top:hover {
+    background: #003d99;
+    transform: translateY(-2px);
+}
+
+/* Print Styles */
+@media print {
+    .navbar, .hero-foot, .footer, .button {
+        display: none !important;
+    }
+    
+    .hero {
+        background: white !important;
+        color: black !important;
+    }
+    
+    .photo-card {
+        break-inside: avoid;
+        margin-bottom: 1rem;
+    }
+}

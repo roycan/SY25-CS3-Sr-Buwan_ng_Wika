@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buwan ng Wika 2025 - Filipino Attire Showcase</title>
+    
+    <!-- Bulma CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar is-primary" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a class="navbar-item" href="#home">
+                <img src="images/ph-flag-icon.svg" width="28" height="28" alt="Philippines Flag" style="margin-right: 10px;">
+                <strong>Buwan ng Wika 2025</strong>
+            </a>
+
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+
+        <div id="navbarBasicExample" class="navbar-menu">
+            <div class="navbar-start">
+                <a class="navbar-item" href="#home">
+                    <i class="fas fa-home"></i>&nbsp;Home
+                </a>
+                <a class="navbar-item" href="#gallery">
+                    <i class="fas fa-images"></i>&nbsp;Gallery
+                </a>
+                <a class="navbar-item" href="#about">
+                    <i class="fas fa-info-circle"></i>&nbsp;About
+                </a>
+                <a class="navbar-item" href="#submit">
+                    <i class="fas fa-upload"></i>&nbsp;Submit Photo
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero is-primary is-medium">
+        <div class="hero-body">
+            <div class="container has-text-centered">
+                <h1 class="title is-1 has-text-weight-bold">
+                    <i class="fas fa-heart" style="color: #ff3860;"></i>
+                    Mahal Kong Pilipinas
+                </h1>
+                <h2 class="subtitle is-3">
+                    Celebrating Buwan ng Wika 2025
+                </h2>
+                <p class="is-size-5 mb-5">
+                    Showcasing the beauty of Filipino culture through traditional attire
+                </p>
+                <a class="button is-warning is-large" href="#gallery">
+                    <i class="fas fa-camera"></i>&nbsp;
+                    View Student Gallery
+                </a>
+            </div>
+        </div>
+        <div class="hero-foot">
+            <div class="container">
+                <div class="has-text-centered pb-4">
+                    <i class="fas fa-chevron-down fa-2x animate-bounce"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="section">
+        <div class="container">
+            <div class="columns is-multiline has-text-centered">
+                <div class="column is-3">
+                    <div class="box stats-box">
+                        <i class="fas fa-users fa-3x has-text-primary mb-3"></i>
+                        <h3 class="title is-3" id="student-count">0</h3>
+                        <p class="subtitle">Students Participated</p>
+                    </div>
+                </div>
+                <div class="column is-3">
+                    <div class="box stats-box">
+                        <i class="fas fa-images fa-3x has-text-info mb-3"></i>
+                        <h3 class="title is-3" id="photo-count">0</h3>
+                        <p class="subtitle">Photos Shared</p>
+                    </div>
+                </div>
+                <div class="column is-3">
+                    <div class="box stats-box">
+                        <i class="fas fa-school fa-3x has-text-success mb-3"></i>
+                        <h3 class="title is-3">1</h3>
+                        <p class="subtitle">School United</p>
+                    </div>
+                </div>
+                <div class="column is-3">
+                    <div class="box stats-box">
+                        <i class="fas fa-flag fa-3x has-text-danger mb-3"></i>
+                        <h3 class="title is-3">100%</h3>
+                        <p class="subtitle">Filipino Pride</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <div class="has-text-centered mb-6">
+                <h2 class="title is-2">
+                    <i class="fas fa-camera"></i> Student Gallery
+                </h2>
+                <p class="subtitle is-4">
+                    Beautiful Filipino attire worn with pride!
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="has-text-centered mb-5">
+                <div class="buttons is-centered">
+                    <button class="button is-primary filter-btn" data-filter="all">All</button>
+                    <button class="button is-outlined filter-btn" data-filter="traditional">Traditional</button>
+                    <button class="button is-outlined filter-btn" data-filter="modern">Modern Filipino</button>
+                    <button class="button is-outlined filter-btn" data-filter="formal">Formal Wear</button>
+                </div>
+            </div>
+
+            <!-- Photo Grid -->
+            <div id="photo-grid" class="columns is-multiline">
+                <!-- Sample photos will be generated by JavaScript -->
+            </div>
+
+            <!-- Load More Button -->
+            <div class="has-text-centered mt-5">
+                <button id="load-more" class="button is-primary is-medium">
+                    <i class="fas fa-plus"></i>&nbsp;Load More Photos
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section has-background-light">
+        <div class="container">
+            <div class="columns is-vcentered">
+                <div class="column is-6">
+                    <h2 class="title is-2">
+                        <i class="fas fa-heart"></i> About Buwan ng Wika
+                    </h2>
+                    <div class="content is-medium">
+                        <p>
+                            <strong>Buwan ng Wika</strong> is an annual celebration in the Philippines that honors the Filipino language and culture. This year, we celebrate by showcasing the beautiful traditional and modern Filipino attire worn by our students.
+                        </p>
+                        <p>
+                            Through this gallery, we aim to:
+                        </p>
+                        <ul>
+                            <li>Promote Filipino cultural heritage</li>
+                            <li>Encourage students to embrace their identity</li>
+                            <li>Showcase the diversity of Filipino fashion</li>
+                            <li>Build school community and pride</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="column is-6">
+                    <figure class="image">
+                        <img src="images/filipino-culture.svg" alt="Filipino Culture" class="cultural-image">
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Submit Photo Section -->
+    <section id="submit" class="section">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-8">
+                    <div class="box">
+                        <h2 class="title is-2 has-text-centered">
+                            <i class="fas fa-upload"></i> Submit Your Photo (Work In Progress)
+                        </h2>
+                        <p class="subtitle has-text-centered">
+                            Share your Filipino attire and join the celebration!
+                        </p>
+                        
+                        <form id="photo-submit-form">
+                            <div class="field">
+                                <label class="label">Your Name</label>
+                                <div class="control has-icons-left">
+                                    <input class="input" type="text" placeholder="Enter your full name" required>
+                                    <span class="icon is-small is-left">
+                                        <i class="fas fa-user"></i>
+                                    </span>
+                                </div>
+                            </div>
+                            
+                            <div class="field">
+                                <label class="label">Grade Level</label>
+                                <div class="control">
+                                    <div class="select is-fullwidth">
+                                        <select required>
+                                            <option value="">Select your grade</option>
+                                            <option value="7">Grade 7</option>
+                                            <option value="8">Grade 8</option>
+                                            <option value="9">Grade 9</option>
+                                            <option value="10">Grade 10</option>
+                                            <option value="11">Grade 11</option>
+                                            <option value="12">Grade 12</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="field">
+                                <label class="label">Attire Category</label>
+                                <div class="control">
+                                    <div class="select is-fullwidth">
+                                        <select required>
+                                            <option value="">Choose category</option>
+                                            <option value="traditional">Traditional (Barong, Baro't Saya, etc.)</option>
+                                            <option value="modern">Modern Filipino</option>
+                                            <option value="formal">Formal Wear</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="field">
+                                <label class="label">Photo Description</label>
+                                <div class="control">
+                                    <textarea class="textarea" placeholder="Tell us about your outfit and what it means to you..." rows="3"></textarea>
+                                </div>
+                            </div>
+                            
+                            <div class="field">
+                                <label class="label">Upload Photo</label>
+                                <div class="file has-name is-fullwidth">
+                                    <label class="file-label">
+                                        <input class="file-input" type="file" name="photo" accept="image/*" required>
+                                        <span class="file-cta">
+                                            <span class="file-icon">
+                                                <i class="fas fa-upload"></i>
+                                            </span>
+                                            <span class="file-label">
+                                                Choose a photo...
+                                            </span>
+                                        </span>
+                                        <span class="file-name">
+                                            No file selected
+                                        </span>
+                                    </label>
+                                </div>
+                                <p class="help">Maximum file size: 5MB. Accepted formats: JPG, PNG, GIF</p>
+                            </div>
+                            
+                            <div class="field">
+                                <div class="control">
+                                    <button class="button is-primary is-fullwidth is-medium" type="submit">
+                                        <i class="fas fa-paper-plane"></i>&nbsp;
+                                        Submit Photo
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        
+                        <div class="notification is-info is-light">
+                            <i class="fas fa-info-circle"></i>
+                            <strong>Note:</strong> All submitted photos will be reviewed before being added to the gallery. Please ensure your photo follows school guidelines.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer has-background-dark has-text-white">
+        <div class="container">
+            <div class="columns">
+                <div class="column is-8">
+                    <h3 class="title is-4 has-text-white">
+                        <i class="fas fa-school"></i> Buwan ng Wika 2025
+                    </h3>
+                    <p class="subtitle is-6 has-text-grey-light">
+                        Celebrating Filipino culture through traditional attire
+                    </p>
+                    <p class="has-text-grey-light">
+                        "Ang hindi marunong lumingon sa pinanggalingan ay hindi makararating sa paroroonan." - Dr. José Rizal
+                    </p>
+                </div>
+                <div class="column is-4 has-text-right">
+                    <p class="has-text-grey-light">
+                        <i class="fas fa-calendar"></i> August 2025<br>
+                        <i class="fas fa-heart"></i> Made with love for Filipino culture<br>
+                        <i class="fab fa-github"></i> Open source on GitHub
+                    </p>
+                </div>
+            </div>
+            <hr style="background-color: #4a4a4a;">
+            <div class="has-text-centered">
+                <p class="has-text-grey-light">
+                    &copy; 2025 Buwan ng Wika Celebration. Built by students, for students.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Photo Modal -->
+    <div id="photo-modal" class="modal">
+        <div class="modal-background"></div>
+        <div class="modal-content">
+            <p class="image">
+                <img id="modal-image" src="" alt="">
+            </p>
+            <div class="modal-info">
+                <h3 id="modal-name" class="title is-4 has-text-white"></h3>
+                <p id="modal-description" class="has-text-white"></p>
+            </div>
+        </div>
+        <button class="modal-close is-large" aria-label="close"></button>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

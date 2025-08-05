@@ -3,6 +3,31 @@
 // Sample student data - In a real application, this would come from a database
 const sampleStudents = [
     {
+        name: "Joshua Paul Mallari",
+        grade: "9",
+        category: "traditional",
+        description: "I am wearing a traditional vest from the Ifugao Tribe that was given to my Father",
+        image: "images/samples/mallari.png",
+        date: "2025-08-04"
+    },
+
+    {
+        name: "Patricia Ysabel Santos",
+        grade: "9",
+        category: "modern",
+        description: "Wearing my mom’s Filipiniana that she bought this summer that I find pretty.",
+        image: "images/samples/santos.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Keone Robled",
+        grade: "9",
+        category: "formal",
+        description: " Wearing My Barong Tagalog for the Buwan ng Wika Kasuotang Filipino to respect the tradition!.",
+        image: "images/samples/keone.png",
+        date: "2025-08-04"
+    },
+    {
         name: "Amber Daphne Buico",
         grade: "9",
         category: "traditional",
@@ -18,77 +43,145 @@ const sampleStudents = [
         image: "images/samples/delaFuente.png",
         date: "2025-08-04"
     },
+
 {
-        name: "Hannah Chan",
-        grade: "9",
-        category: "formal",
-        description: "Wearing a black modern filipiniana.",
-        image: "images/samples/hannah.png",
-        date: "2025-08-04"
-    },
-{
-        name: "Aldixiander Navarro",
-        grade: "9",
-        category: "formal",
-        description: "\left[ \frac{(12^2 - 5 \cdot 4) + \sqrt{144}}{2} + \left( \frac{3! \cdot (4 + 2)}{2} \right) \right] + \left( \frac{100}{2} - \left(7 + \frac{9}{3}\right) \right)", 
-        image: "images/samples/navarro.png",
-        date: "2025-08-04"
-    },
-{
-        name: "Summer Guevarra",
-        grade: "9",
-        category: "photography of my friends",
-        description: "Wearing barong and filipiniana",
-        image: "images/samples/na15b.png",
-        date: "2025-08-04"
-    },
-{
-        name: "Summer Guevarra",
-        grade: "9",
-        category: "photography of my friends",
-        description: "Wearing barong and filipiniana",
-        image: "images/samples/na15a.png",
-        date: "2025-08-04"
-    },
-    {
-        name: "Daniel Gabud",
-        grade: "9",
-        category: "formal",
-        description: "looks AI generated",
-        image: "images/samples/daniel.png",
-        date: "2025-08-04"
-    },
-    {
-        name: "Juan Asperin",
-        grade: "9",
-        category: "formal",
-        description: "wearing barong",
-        image: "images/samples/asperin.png",
-        date: "2025-08-01"
-    },
-    {
-        name: "Yuuna Jarme",
+        name: "Audrey Margaret Tan “Maggie”",
         grade: "9",
         category: "modern",
-        description: "Using a filter in instagram",
-        image: "images/samples/na19.png",
+        description: "Wearing a blue dress and bolero + heels that lowk make me look like a teacher",
+        image: "images/samples/tan.png",
         date: "2025-08-04"
     },
-    {
-        name: "Jenna Angela Guiang",
+{
+        name: "Sophia Ysabelle Salvador",
         grade: "9",
         category: "modern",
-        description: "Picture of myself wearing a Filipiniana.",
-        image: "images/samples/na16.png",
+        description: "Wearing my PSHS uniform because I forgot my filipiniana at home.",
+        image: "images/samples/salvador.png",
+        date: "2025-08-04"
+    },
+{
+        name: "David Emmnauel V. Babaran",
+        grade: "9",
+        category: "modern",
+        description: "Wearing my father’s spare barong, since I couldn’t find any other barongs, and my old ones don’t fit me anymore .",
+        image: "images/samples/babaran.png",
+        date: "2025-08-04"
+    },
+{
+        name: "Reeva Emerille Tapia",
+        grade: "9",
+        category: "traditional",
+        description: "Wearing my filipiniana with a simple pattern but bright vibe!",
+        image: "images/samples/tapia.png",
+        date: "2025-08-01"
+    },
+{
+        name: "Rachelle Ceana Angela Gucyam",
+        grade: "9",
+        category: "traditional",
+        description: "Wearing the Filipiñana that has my favorite color green and the Filipiñana I am most loyal to.",
+        image: "images/samples/gucyam.png",
         date: "2025-08-04"
     },
     {
-        name: "Anica Malang",
+        name: "Miguel Yague",
         grade: "9",
-        category: "picture",
-        description: "Pic with friends at the monkey bars! ",
-        image: "images/samples/na21.png",
-        date: "2025-08-01"
+        category: "traditional",
+        description: "Wearing an old barong",
+        image: "images/samples/yague.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Ryan Gavin Balares",
+        grade: "9",
+        category: "traditional",
+        description: "Wearing a barong tagalog my parents got recently",
+        image: "images/samples/balares.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Mateo Uno Dulay, Bettina Frances Fernandez, Reign Mckayla Saquing, Emma Noelle Tancinco",
+        grade: "9",
+        category: "traditional",
+        description: `Wearing my Barong Tagalog for extra credit lol :D \n
+           Wearing my filipiniana because I didn't want to go to school with my regular uniform, also for bonuses. \n
+           Wearing my uniform because technically... I'm a PHILIPPINE science high school student :3 \n
+           I got this from one of my friends :DDDD (i dont have filipiniana)`,
+        image: "images/samples/Sr8_9_22_26.png",
+        date: "2025-08-04"
+    },
+        {
+        name: "Zach Magat",
+        grade: "9",
+        category: "modern",
+        description: "Wearing my dad’s barong since my old ones don’t fit me.",
+        image: "images/samples/magat.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Luis Miguel de Guzman",
+        grade: "9",
+        category: "formal",
+        description: "I am wearing a formal barong used by my father when he attends meetings in his line of work.",
+        image: "images/samples/deguzman.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Tim B. Surla",
+        grade: "9",
+        category: "formal",
+        description: "I am wearing a barong that I wore to my Grade 6 Graduation and a few other events.",
+        image: "images/samples/surla.png",
+        date: "2025-08-04"
+    },
+        {
+        name: "Ramos Jann Albee",
+        grade: "9",
+        category: "modern",
+        description: "Wearing normal uniform since my parent doesnt wanna spend money huhu.",
+        image: "images/samples/ramos.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Jose Angelo Perez",
+        grade: "9",
+        category: "traditional",
+        description: "Wearing a Barong Tagalog I borrowed from my younger brother... Somehow fits me",
+        image: "images/samples/perez.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Brentt Sayo",
+        grade: "9",
+        category: "traditional",
+        description: "Wearing the barong my family has had for quite a time, still wearing it with Filipino pride.",
+        image: "images/samples/sayo.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Foronda, Kleo, Flores, Zaira, Lee, Yu",
+        grade: "9",
+        category: "traditional",
+        description: "Making our ancestors proud🦅🦅🦅🇵🇭🇵🇭",
+        image: "images/samples/foronda_flores_lee.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Rafael Yague",
+        grade: "9",
+        category: "traditional",
+        description: "Clothes from SM north.",
+        image: "images/samples/rafael.png",
+        date: "2025-08-04"
+    },
+    {
+        name: "Jairo Stian Reolizo",
+        grade: "9",
+        category: "formal",
+        description: "I am wearing my dad’s gray barong that he uses in some events (my barong doesn’t fit me anymore :( ).",
+        image: "images/samples/reolizo.png",
+        date: "2025-08-04"
     }
 ];
 
